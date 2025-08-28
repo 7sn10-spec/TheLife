@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Life</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="icon" href="https://media.discordapp.net/attachments/1251387589722898432/1407280991793451068/next.png?ex=68b20e4e&is=68b0bcce&hm=82cbf19702e05c6b9c561e183ba40f9d94316c359f04af6b476b9f1e335746af&=&format=webp&quality=lossless">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap');
+
+        :root {
+            --primary: #007BFF; /* الأزرق */
+            --dark: #1a1a2e;
+            --light: #ffffff;
+            --hover: #0056b3; /* الأزرق الغامق عند الهوفر */
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Cairo', sans-serif;
+            user-select: none; 
+        }
+
+        body {
+            background: linear-gradient(135deg, var(--dark), #16213e);
+            color: var(--light);
+            min-height: 100vh;
+        }
+
+        .navbar {
+            background: rgba(26, 26, 46, 0.95);
+            backdrop-filter: blur(10px);
+            padding: 1rem 2rem;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 100;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .logo {
+            font-size: 2rem;
+            font-weight: 900;
+            color: var(--primary);
+            text-decoration: none;
+            letter-spacing: 2px;
+            transition: 0.3s;
+        }
+
+        .logo:hover {
+            text-shadow: 0 0 15px var(--primary);
+        }
+
+        .discord-btn {
+            background: var(--primary);
+            color: var(--dark);
+            padding: 0.7rem 1.5rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: 0.3s;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .discord-btn:hover {
+            background: var(--hover);
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0, 123, 255, 0.3);
+        }
+
+        .footer {
+            text-align: center;
+            padding: 30px;
+            margin-top: 50px;
+            background: rgba(255, 255, 255, 0.05);
+        }
+
+        .footer-logo {
+            font-size: 1.5rem;
+            font-weight: 900;
+            color: var(--primary);
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    
+    <nav class="navbar">
+        <a href="#" class="logo">The Life</a>
+        <a href="https://discord.gg/69zfgbZb" class="discord-btn" target="_blank">
+            <i class="fab fa-discord"></i>
+            انضم للديسكورد
+        </a>
+    </nav>
+
+    <div class="container">
+        <div class="rules-grid" id="rulesGrid"></div>
+    </div>
+
+    <footer class="footer">
+        <p>جميع الحقوق محفوظة The Life &copy; 2025</p>
+    </footer>
+
+</body>
+</html>
